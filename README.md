@@ -35,7 +35,7 @@ shuffle-letters/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/lemasieu/shuffle-letters.git
+   git clone https://github.com/sieule/shuffle-letters.git
    ```
 2. **Navigate to the project folder**
    ```bash
