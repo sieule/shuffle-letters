@@ -4,7 +4,7 @@ A simple, interactive web tool that shuffles the letters of any word you enter a
 
 ## 🚀 Live Demo
 
-Check out the live demo: [https://sieu.io.vn/github/shuffle-letters](https://sieu.io.vn/github/shuffle-letters)
+Check out the live demo: [https://sieu.io.vn/github/shuffle-letters/](https://sieu.io.vn/github/shuffle-letters/)
 
 ## ✨ Features
 
